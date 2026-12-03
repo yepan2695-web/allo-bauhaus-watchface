@@ -1,0 +1,31 @@
+{
+  "item": {
+    "id": "979815654766",
+    "restype": "watchface",
+    "name": "字长了",
+    "description": "让数字沿着细长的屏幕舒展开来。《字长了》以拉长的字形和清晰的色块呈现时间，提供黄黑、红白、蓝黄三套配色，以及“日期与电量”和“仅时间”两种布局，包含息屏显示。\n\n24 小时制，适用于小米手环 11 NFC。本作品免费提供。",
+    "preview": [
+      "media/preview-aod.png",
+      "media/preview-color-1.png",
+      "media/preview-color-2.png",
+      "media/preview-color-3.png"
+    ],
+    "icon": "media/icon-800x800.webp",
+    "cover": "media/cover-1200x800.png",
+    "author": [
+      {
+        "name": "ymuye61",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11nfc": {
+      "version": "1.1.0",
+      "file_name": "downloads/Allo-Bauhaus-24h-Band11-NFC.bin",
+      "versionCode": 65792
+    }
+  },
+  "ext": {}
+}
