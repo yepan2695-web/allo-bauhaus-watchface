@@ -11,7 +11,7 @@
       "media/preview-aod.png"
     ],
     "icon": "media/Hourform-Smooth-Icon.webp",
-    "cover": "media/Hourform-Aligned-Cover.png",
+    "cover": "media/Hourform-AstroBox-Three-Colours-AOD.png",
     "author": [
       {
         "name": "ymuye61",
@@ -34,7 +34,7 @@
   "downloads": {
     "xmb11nfc": {
       "version": "1.1.0",
-      "file_name": "downloads/Allo-Bauhaus-24h-Band11-NFC.bin",
+      "file_name": "downloads/字长了-Band11-v1.bin",
       "versionCode": 65792
     }
   },
